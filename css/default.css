@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap');
+
+:root{
+    --background-color: #5F00BA;
+    --realce-color: #0FF4C6;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+body{
+    color: #ffff;
+    background: var(--background-color);
+    font-family:"Montserrat",sans-serif;
+    font-size: 16px;
+    overflow: hidden;
+}
